@@ -1,6 +1,7 @@
+// For a new release: upload the new parts, then change version, size and parts.
 window.RELEASE = {
   version: "1.4.3",
-  apk: "https://github.com/igeisraeloluwapamilerin-netizen/miMx-download/releases/latest/download/MI-MIX.apk",
-  whatsapp: "https://chat.whatsapp.com/L37QCm8JF9iLqyqQEjxHhz?s=cl&p=a&iam=2",
-  preview: false
+  size: 56644987,
+  parts: ["MI-MIX-143.part1", "MI-MIX-143.part2", "MI-MIX-143.part3"],
+  whatsapp: "https://chat.whatsapp.com/L37QCm8JF9iLqyqQEjxHhz?s=cl&p=a&iam=2"
 };
